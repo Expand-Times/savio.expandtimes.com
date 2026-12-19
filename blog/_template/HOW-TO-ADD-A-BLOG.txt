@@ -20,6 +20,7 @@ STEP 2 - Find and replace in the new index.html
   POST_TOPIC     Habits                    (Habits, Study, How-to, Comparisons, or a new one)
   DATE_NUMBER    2026-12-20
   DATE_TEXT      December 20, 2026
+  READ_MINUTES   4                         (words in the post divided by 230, rounded up)
 
   Do not type double quotes (") inside the title or summary.
 
@@ -31,11 +32,12 @@ STEP 3 - Write the blog
 
 STEP 4 - Add it to the blog list
   Open  blog/index.html , paste this just above the first  <a class="card"
-  and change the four marked things:
+  and change the marked things. Spell the topic exactly like the other
+  cards (How-to, Habits, Study, Comparisons), or the filter shows it twice:
 
-<a class="card" data-topic="Habits" href="phone-free-morning/index.html">
+<a class="card" data-topic="Habits" href="phone-free-morning/">
   <div>
-    <span class="tag">Habits</span>
+    <span class="tag">Habits &middot; Updated <time datetime="2026-12-20">Dec 2026</time> &middot; 4 min read</span>
     <h2>How to Have a Phone-Free Morning</h2>
     <p>One short line about the post.</p>
   </div>
@@ -43,7 +45,7 @@ STEP 4 - Add it to the blog list
 
   A picture is optional. To add one, put it in  blog/covers/  and add this
   line above <div>:
-  <img src="covers/phone-free-morning.png" alt="">
+  <img src="covers/phone-free-morning.png" alt="Cover image for How to Have a Phone-Free Morning">
   If you do, also use its name instead of default.png in your post's
   "og:image" line.
 
@@ -55,12 +57,17 @@ STEP 5 - Tell search engines
 
 
 STEP 6 - Check, then publish
-  Double-click your new index.html to preview it.
+  Double-click your new index.html to preview it. Links end in a folder
+  name (for example  ../how-to-stop-doomscrolling/ ), so clicking them on
+  your own computer may show a folder instead of the page. They work on
+  the live site. Write new links the same way, never ending in index.html.
   Check that no word in CAPITALS is left, then commit and push.
 
 
 TO EDIT A BLOG
   Change the text in that blog's index.html. Do not rename its folder.
+  If you change it a lot, put the new date in its "dateModified" line and
+  in its card's "Updated" text in blog/index.html.
   Menu, footer and the "Get Savio" box are in  blog/layout.js .
 
 
@@ -74,6 +81,19 @@ GOOD TO KNOW
     That lets Google Play Console show which post brought installs.
   - Link to two or three other posts in your text, where the reader would
     want them next.
+
+
+iOS LAUNCH DAY
+  1. Open  blog/layout.js  and paste the App Store link into  APP_STORE = '' .
+     From then on the download box shows both stores, and iPhone and iPad
+     visitors get the App Store in the menu, the phone bar and every
+     "Google Play" link inside the posts. Android visitors see no change.
+  2. Search all files for  iOS coming soon  and  iOS is coming  and reword
+     those lines (they are in most posts, blog/index.html and index.html).
+  3. In the main index.html, change  "operatingSystem":"ANDROID"  to
+     "ANDROID, iOS"  and update the home page's own download buttons.
+  Search engines always see the Google Play links in the page itself; the
+  switch to the App Store only happens in the visitor's browser.
 
 
 MAKE IT YOURS (this matters most for search and for readers)
