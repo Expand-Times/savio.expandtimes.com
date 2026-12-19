@@ -1,0 +1,6 @@
+/* Shared by every page that uses this reset. Load it before the page stylesheet. */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
