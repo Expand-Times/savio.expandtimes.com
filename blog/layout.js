@@ -48,7 +48,7 @@
 
     footer: `
 <footer><div class="wrap">
-  <span>&copy; ${new Date().getFullYear()} Savio by Expand Times</span>
+  <span>&copy; ${new Date().getFullYear()} Savio by <a href="https://expandtimes.com/">Expand Times</a></span>
   <a href="${page('index.html')}">Home</a>
   <a href="${page('blog/index.html')}">Blog</a>
   <a href="${page('privacy-policy.html')}">Privacy Policy</a>
