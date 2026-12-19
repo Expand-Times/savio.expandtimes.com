@@ -1,0 +1,88 @@
+HOW TO ADD A BLOG
+(Any text editor works. No software to install.)
+
+Example used below: a post called "How to Have a Phone-Free Morning".
+
+
+STEP 1 - Copy the folder
+  Copy  blog/_template  and rename the copy, for example:
+  blog/phone-free-morning
+  Use small letters and dashes only. This name is the web address.
+  Delete this text file from your new copy.
+
+
+STEP 2 - Find and replace in the new index.html
+  Use "Replace All" for each of these:
+
+  POST_TITLE     How to Have a Phone-Free Morning
+  POST_SUMMARY   One or two sentences shown in Google results (about 150 letters)
+  POST_ADDRESS   phone-free-morning        (same as the folder name)
+  POST_TOPIC     Habits                    (Habits, Study, How-to, Comparisons, or a new one)
+  DATE_NUMBER    2026-12-20
+  DATE_TEXT      December 20, 2026
+
+  Do not type double quotes (") inside the title or summary.
+
+
+STEP 3 - Write the blog
+  Write between ARTICLE START and ARTICLE END, then edit the FAQ lines.
+  Every <h2> heading appears in "On this page" by itself.
+
+
+STEP 4 - Add it to the blog list
+  Open  blog/index.html , paste this just above the first  <a class="card"
+  and change the four marked things:
+
+<a class="card" data-topic="Habits" href="phone-free-morning/index.html">
+  <div>
+    <span class="tag">Habits</span>
+    <h2>How to Have a Phone-Free Morning</h2>
+    <p>One short line about the post.</p>
+  </div>
+</a>
+
+  A picture is optional. To add one, put it in  blog/covers/  and add this
+  line above <div>:
+  <img src="covers/phone-free-morning.png" alt="">
+  If you do, also use its name instead of default.png in your post's
+  "og:image" line.
+
+
+STEP 5 - Tell search engines
+  Open  sitemap.xml  (in the main website folder) and add one line before </urlset>:
+
+<url><loc>https://savio.expandtimes.com/blog/phone-free-morning/</loc></url>
+
+
+STEP 6 - Check, then publish
+  Double-click your new index.html to preview it.
+  Check that no word in CAPITALS is left, then commit and push.
+
+
+TO EDIT A BLOG
+  Change the text in that blog's index.html. Do not rename its folder.
+  Menu, footer and the "Get Savio" box are in  blog/layout.js .
+
+
+GOOD TO KNOW
+  - Lines starting with <div data-part=...> are filled in automatically
+    (menu, download box, footer). Leave them as they are.
+  - A small "Get it on Google Play" card appears by itself before the third
+    heading, and a download bar appears on phones. Nothing to add.
+  - To link to Google Play inside your text, copy a Play link from another
+    post and change the last word (after utm_campaign%3D) to your folder name.
+    That lets Google Play Console show which post brought installs.
+  - Link to two or three other posts in your text, where the reader would
+    want them next.
+
+
+MAKE IT YOURS (this matters most for search and for readers)
+  - Add something only you could write: a screenshot from your own phone,
+    what happened when you tried it, a real user question (with permission).
+  - Each post has a <!-- YOUR TEAM: ... --> note near the top saying what
+    would help it most.
+  - Use a real person's name in the byline if they agree, instead of
+    "the Savio team", and say what they do.
+  - Don't copy the shape of another post. Pick the format the topic needs:
+    steps, a story, a comparison or a short essay.
+  - Never invent test results, quotes or numbers.
