@@ -140,6 +140,13 @@ footer .wrap {
   font-size: clamp(28px, 4vw, 38px);
   margin-bottom: 8px;
 }
+.intro .inline-app {
+  margin: 22px 0 6px;
+}
+.intro .inline-app p {
+  color: inherit;
+  font-size: inherit;
+}
 .intro p {
   color: var(--mut);
   font-size: 17px;
@@ -416,6 +423,12 @@ details p {
   padding: 24px;
   font: 16px/1.6 var(--ui);
 }
+/* both store buttons, once the iOS app is out (APP_STORE in layout.js) */
+.cta .stores {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
 .cta > img {
   flex: none;
   border-radius: 12px;
@@ -456,11 +469,13 @@ article .cta li:before {
   border-radius: 9px;
   background: #00112b;
 }
-article .inline-app p {
+article .inline-app p,
+.intro .inline-app p {
   margin: 0;
   flex: 1;
 }
-article .inline-app a {
+article .inline-app a,
+.intro .inline-app a {
   flex: none;
   color: var(--accent);
   font-weight: 600;
@@ -514,10 +529,12 @@ article .inline-app a {
   .inline-app {
     flex-wrap: wrap;
   }
-  article .inline-app p {
+  article .inline-app p,
+  .intro .inline-app p {
     flex: 1 1 calc(100% - 60px);
   }
-  article .inline-app a {
+  article .inline-app a,
+  .intro .inline-app a {
     margin-left: 54px;
   }
 }

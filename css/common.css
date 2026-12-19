@@ -4,3 +4,16 @@
   margin: 0;
   padding: 0;
 }
+
+/* "Expand Times" sits inside plain footer/credit text, so it needs its own underline to read as a link.
+   Nav links (e.g. the home footer's "Contact") keep their page's own style. */
+:not(nav) > a[href="https://expandtimes.com/"] {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+:not(nav) > a[href="https://expandtimes.com/"]:hover {
+  opacity: 0.75;
+}
